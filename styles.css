@@ -65,7 +65,7 @@ main {
 }
 .photo { width: clamp(80px, 7vw, 112px); height: auto; aspect-ratio: 2 / 3; object-fit: cover; filter: grayscale(1); }
 .me h1 { margin-top: clamp(16px, 2.6vh, 28px); font-size: clamp(26px, 2.4vw, 38px); font-weight: 500; line-height: 1.05; letter-spacing: -0.03em; }
-.me .role { margin-top: 6px; font-size: clamp(15px, 1.15vw, 18px); }
+.me .role { margin-top: 6px; white-space: pre-line; font-size: clamp(15px, 1.15vw, 18px); }
 .me .bio { margin-top: clamp(14px, 2vh, 22px); max-width: 30ch; font-size: clamp(15px, 1.15vw, 18px); line-height: 1.38; letter-spacing: -0.01em; }
 .me .stack { margin-top: 10px; max-width: 34ch; font-size: clamp(13px, 1vw, 15px); line-height: 1.4; }
 .me .bio + .stack { margin-top: clamp(16px, 2.4vh, 24px); }
